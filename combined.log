@@ -1,0 +1,21 @@
+{"level":"info","message":"MongoDB Connected: ac-9qjtt52-shard-00-02.1vhmsiz.mongodb.net","timestamp":"2025-10-10 16:33:03"}
+{"level":"warn","message":"Email configuration is incomplete. Emails will not be sent.","timestamp":"2025-10-10 16:33:03"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-10-10 16:33:03"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","timestamp":"2025-10-10 16:33:03"}
+{"level":"info","message":"SIGINT received, shutting down gracefully","timestamp":"2025-10-10 17:00:33"}
+{"level":"info","message":"MongoDB Connected: ac-9qjtt52-shard-00-00.1vhmsiz.mongodb.net","timestamp":"2025-10-10 17:00:40"}
+{"level":"warn","message":"Email configuration is incomplete. Emails will not be sent.","timestamp":"2025-10-10 17:00:40"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-10-10 17:00:40"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","timestamp":"2025-10-10 17:00:40"}
+{"level":"error","message":"Invalid credentials","method":"POST","stack":"Error: Invalid credentials\n    at createApiError (file:///C:/Users/ajan0/Desktop/wahab_BI/src/utils/helpers.js:39:17)\n    at AuthService.login (file:///C:/Users/ajan0/Desktop/wahab_BI/src/services/auth.service.js:13:13)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async file:///C:/Users/ajan0/Desktop/wahab_BI/src/controllers/auth.controller.js:7:47","timestamp":"2025-10-10 17:00:52","url":"/api/auth/login"}
+{"level":"info","message":"MongoDB Connected: ac-9qjtt52-shard-00-01.1vhmsiz.mongodb.net","timestamp":"2025-10-10 17:03:13"}
+{"level":"warn","message":"Email configuration is incomplete. Emails will not be sent.","timestamp":"2025-10-10 17:03:13"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-10-10 17:03:13"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","timestamp":"2025-10-10 17:03:13"}
+{"level":"info","message":"MongoDB Connected: ac-9qjtt52-shard-00-00.1vhmsiz.mongodb.net","timestamp":"2025-10-10 17:06:59"}
+{"level":"warn","message":"Email configuration is incomplete. Emails will not be sent.","timestamp":"2025-10-10 17:06:59"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2025-10-10 17:06:59"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","timestamp":"2025-10-10 17:06:59"}
+{"level":"info","message":"MongoDB Connected: ac-9qjtt52-shard-00-02.1vhmsiz.mongodb.net","timestamp":"2025-10-10 17:18:38"}
+{"level":"info","message":"MongoDB Connected: ac-9qjtt52-shard-00-02.1vhmsiz.mongodb.net","timestamp":"2025-10-10 17:19:45"}
+{"level":"info","message":"MongoDB Connected: ac-9qjtt52-shard-00-02.1vhmsiz.mongodb.net","timestamp":"2025-10-10 17:21:41"}
