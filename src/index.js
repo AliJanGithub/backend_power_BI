@@ -10,6 +10,7 @@ import { setupCommentSocket } from './sockets/comments.socket.js';
 const startServer = async () => {
   try {
     await connectDB();
+     console.log("🧩 EMAIL CONFIG DEBUG:", config.email.smtp);
 
     await emailService.initialize();
 

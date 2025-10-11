@@ -18,7 +18,7 @@ export const authenticate = async (req, res, next) => {
       decoded = jwt.verify(token, config.jwt.accessSecret);
     } catch (err) {
       if (err.name === 'TokenExpiredError') {
-        throw createApiError('Token expired', 401);
+        throw createApiError('Token exxpired', 401);
       }
       throw createApiError('Invalid token', 401);
     }

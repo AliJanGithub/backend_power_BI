@@ -13,7 +13,7 @@ export const config = {
   jwt: {
     accessSecret: process.env.JWT_ACCESS_SECRET || 'dev_access_secret_change_in_production',
     refreshSecret: process.env.JWT_REFRESH_SECRET || 'dev_refresh_secret_change_in_production',
-    accessExpiry: process.env.JWT_ACCESS_EXPIRY || '15m',
+    accessExpiry: process.env.JWT_ACCESS_EXPIRY || '40m',
     refreshExpiry: process.env.JWT_REFRESH_EXPIRY || '7d'
   },
 
@@ -21,7 +21,7 @@ export const config = {
     smtp: {
       host: process.env.SMTP_HOST,
       port: parseInt(process.env.SMTP_PORT || '587'),
-      secure: process.env.SMTP_SECURE === 'true',
+      secure: process.env.SMTP_SECURE==='true' ,
       auth: {
         user: process.env.SMTP_USER,
         pass: process.env.SMTP_PASS

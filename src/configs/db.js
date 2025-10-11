@@ -11,7 +11,7 @@ export const connectDB = async () => {
     logger.info(`MongoDB Connected: ${conn.connection.host}`);
 
     mongoose.connection.on('error', (err) => {
-      logger.error('MongoDB connection error:', err);
+      logger.error('MongoDB connection error:');
     });
 
     mongoose.connection.on('disconnected', () => {
